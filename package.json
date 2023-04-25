@@ -8,8 +8,8 @@
   },
   "scripts": {
     "test": "mocha",
-    "dev": "nodemon node server.js",
-    "start": "node server.js",
+    "dev": "node init && nodemon node server.js",
+    "start": "node init && node server.js",
     "db:migrate-create": "./node_modules/.bin/sequelize model:create",
     "db:migrate-generate": "./node_modules/.bin/sequelize migration:generate",
     "db:migrate": "./node_modules/.bin/sequelize db:migrate",
